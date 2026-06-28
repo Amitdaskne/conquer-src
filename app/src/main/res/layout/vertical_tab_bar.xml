@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/verticalTabBar"
+        android:background="?colorCard"
+        android:layout_width="50.0dip"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:id="@+id/tab1"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/badgefl"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 1" />
+        <ImageView
+            android:id="@+id/tab2"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/target"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 2" />
+        <ImageView
+            android:id="@+id/tab3"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/rifle"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 3" />
+        <ImageView
+            android:id="@+id/tab4"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/machinegun"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 4" />
+        <ImageView
+            android:id="@+id/tab5"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/smggun"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 5" />
+        <ImageView
+            android:id="@+id/tab6"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/snipergun"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 6" />
+        <ImageView
+            android:id="@+id/tab7"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/shotgun"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 7" />
+        <ImageView
+            android:id="@+id/tab8"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/pistol"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 8" />
+        <ImageView
+            android:id="@+id/tab9"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/frypan"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 9" />
+        <ImageView
+            android:id="@+id/tab10"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/grenade"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 10" />
+        <ImageView
+            android:id="@+id/tab11"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/bullet"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 11" />
+        <ImageView
+            android:id="@+id/tab12"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/helmet"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 12" />
+        <ImageView
+            android:id="@+id/tab13"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/medicine"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 13" />
+        <ImageView
+            android:id="@+id/tab14"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/compensator"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 14" />
+        <ImageView
+            android:id="@+id/tab15"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/magazine"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 15" />
+        <ImageView
+            android:id="@+id/tab16"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/grip"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 16" />
+        <ImageView
+            android:id="@+id/tab17"
+            android:background="@drawable/tab_selector"
+            android:padding="10.0dip"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="50.0dip"
+            android:src="@drawable/application"
+            app:tint="@color/gray"
+            android:contentDescription="Tab 17" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#FF5CBEFF</color>
+    <color name="main">#ff04285a</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#f0f3f5</color>
+    <color name="background2">#eef1f3</color>
+    <color name="bg_black">#ebeef1</color>
+    <color name="red">#FF5CBEFF</color>
+    <color name="button">#ff1203</color>
+    <color name="blue">#ff1203</color>
+    <color name="whitegelap">#9C9999</color>
+    <color name="black">#000000</color>
+    <color name="gray">#ffb1b1b1</color>
+    <color name="btngray">#ff353c44</color>
+    <color name="bin_bg5">#031745</color>
+    <color name="background_country">#ff2e2e2e</color>
+    <color name="icondark">#ff353c44</color>
+    <color name="main_theme_color">#ff1203</color>
+    <color name="textfloat">#ff161514</color>
+    <color name="green">#40A20B</color>
+</resources>

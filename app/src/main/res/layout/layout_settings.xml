@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:background="@color/white"
+        android:layout_width="fill_parent"
+        android:layout_height="?actionBarSize"
+        app:title="@string/set"
+        app:titleTextColor="@color/textfloat"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/textfloat" />
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10.0dip">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp">
+            <TextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Hide Recording"
+                android:textAppearance="?textAppearanceSubtitle1"
+                android:textColor="@color/blue"
+                android:textSize="23.0sp"
+                android:layout_marginBottom="10dp"
+                android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/radiusce"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="6.0dip"
+                android:paddingBottom="6.0dip">
+
+                <FrameLayout
+                    android:layout_width="50.0dip"
+                    android:layout_height="50.0dip"
+                    android:layout_marginLeft="8.0dip">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="@dimen/game_icon_size_normal"
+                        android:layout_height="@dimen/game_icon_size_normal"
+                        android:layout_gravity="center"
+                        android:src="@drawable/hide_esp"
+                        app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle" />
+
+                </FrameLayout>
+
+                <Space
+                    android:layout_width="10.0dip"
+                    android:layout_height="0.0dip"
+                    android:layout_gravity="center_vertical" />
+
+                <LinearLayout
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_bold"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:text="Hide Recorder"
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                        android:textColor="@color/black"
+                        android:textSize="16.0sp" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/font"
+                        android:text="Hide Your Esp In Recording"
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/hiderecord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:thumb="@drawable/ios_switch_thumb"
+                    app:track="@drawable/ios_switch_track"
+                    app:showText="false"
+                    android:paddingEnd="10dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </LinearLayout>
+            <TextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/social_apps"
+                android:textAppearance="?textAppearanceSubtitle1"
+                android:textColor="@color/blue"
+                android:textSize="23.0sp"
+                android:layout_marginBottom="10dp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/radiusce"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="8.0dip"
+                android:paddingBottom="8.0dip">
+
+                <FrameLayout
+                    android:layout_width="50.0dip"
+                    android:layout_height="50.0dip"
+                    android:layout_marginLeft="8.0dip">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="@dimen/game_icon_size_normal"
+                        android:layout_height="@dimen/game_icon_size_normal"
+                        android:layout_gravity="center"
+                        android:src="@drawable/fb"
+                        app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle" />
+
+                </FrameLayout>
+
+                <Space
+                    android:layout_width="10.0dip"
+                    android:layout_height="0.0dip"
+                    android:layout_gravity="center_vertical" />
+
+                <LinearLayout
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_bold"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:text="Facebook Via"
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                        android:textColor="@color/black"
+                        android:textSize="16.0sp" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/font"
+                        android:text="5.9.5.0++"
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/InstallFb"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="8.0dip"
+                    android:drawableEnd="@drawable/icfire"
+                    android:fontFamily="@font/poppins_bold"
+                    android:text="@string/install"
+                    android:textColor="@color/white"
+                    android:textSize="10.0sp"
+                    app:backgroundTint="@color/blue" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8.0dip"
+                android:background="@drawable/radiusce"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingTop="8.0dip"
+                android:paddingBottom="8.0dip"
+                android:visibility="visible">
+
+                <FrameLayout
+                    android:layout_width="50.0dip"
+                    android:layout_height="50.0dip"
+                    android:layout_marginLeft="8.0dip">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="@dimen/game_icon_size_normal"
+                        android:layout_height="@dimen/game_icon_size_normal"
+                        android:layout_gravity="center"
+                        android:src="@drawable/tw"
+                        app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle" />
+
+                </FrameLayout>
+
+                <Space
+                    android:layout_width="10.0dip"
+                    android:layout_height="0.0dip"
+                    android:layout_gravity="center_vertical" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_bold"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:text="Twitter"
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                        android:textColor="@color/black"
+                        android:textSize="16.0sp" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/font"
+                        android:text="17.21.0-release.0++"
+                        android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/InstallTwitter"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="8.0dip"
+                    android:drawableEnd="@drawable/icfire"
+                    android:fontFamily="@font/poppins_bold"
+                    android:text="@string/install"
+                    android:textColor="@color/white"
+                    android:textSize="10.0sp"
+                    app:backgroundTint="@color/blue" />
+            </LinearLayout>
+            <TextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Device Info"
+                android:textAppearance="?textAppearanceSubtitle1"
+                android:textColor="@color/blue"
+                android:textSize="23.0sp"
+                android:layout_marginTop="16dp"
+                android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/radiusce"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/modelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Model: "
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/font" />
+
+                <TextView
+                    android:id="@+id/manufacturerText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Manufacturer: "
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/font" />
+
+                <TextView
+                    android:id="@+id/brandText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Brand: "
+                    android:textSize="15sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/font" />
+
+                <TextView
+                    android:id="@+id/versionText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Android Version: "
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/font" />
+
+                <TextView
+                    android:id="@+id/kernelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kernel: "
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/font" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+</LinearLayout>

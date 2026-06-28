@@ -1,0 +1,79 @@
+plugins {
+    id 'com.android.application'
+     id 'org.lsposed.lsparanoid'
+}
+
+android {
+    namespace rootProject.ext.packageName
+    compileSdk 34
+    ndkVersion rootProject.ext.ndkVersion
+    buildToolsVersion rootProject.ext.buildToolsVersion
+    defaultConfig {
+        applicationId rootProject.ext.packageName
+        minSdk 24
+        targetSdk 28
+        versionCode rootProject.ext.versionCode
+        versionName rootProject.ext.versionName
+       // multiDexEnabled true
+        vectorDrawables { 
+            useSupportLibrary true
+        }
+        buildFeatures {
+        buildConfig true
+    }
+        
+        
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+       // signingConfig signingConfigs.debug
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+            jniDebuggable true
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+
+        release {
+            debuggable true
+            jniDebuggable true
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path file('src/main/jni/Android.mk')
+        }
+    }
+    
+    ndkVersion '24.0.8215888'
+}
+
+
+dependencies {
+    implementation fileTree(dir: "libs", include: ["*.jar", "*.aar"])
+    implementation("androidx.multidex:multidex:2.0.1")
+    implementation("androidx.appcompat:appcompat:1.6.1")
+    implementation("com.google.android.material:material:1.9.0")
+    implementation 'org.jdeferred:jdeferred-android-aar:1.2.4'
+ //   implementation "org.jetbrains.kotlin:kotlin-stdlib:1.5.30"
+    implementation 'io.github.molihuan:pathselector:1.1.16'
+    def lottieVersion = "3.4.0"
+    implementation "com.airbnb.android:lottie:$lottieVersion"
+    implementation "com.github.topjohnwu.libsu:core:3.1.1"
+    implementation "androidx.cardview:cardview:1.0.0"
+    implementation 'com.blankj:utilcodex:1.31.1'
+    implementation 'net.lingala.zip4j:zip4j:2.9.0'
+    implementation 'com.github.cazaea:sweet-alert-dialog:1.0.0'
+}
+
